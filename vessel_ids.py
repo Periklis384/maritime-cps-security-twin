@@ -19,9 +19,9 @@ def inspect_telemetry(data):
     if rpm < 1400 and temp > 98.0:
         status = "ATTACK"
         alert_msg = "False Data Injection Detected!"
-        print(f"🚨 [CYBER ATTACK DETECTED] Temp: {temp}°C")
+        print(f" [CYBER ATTACK DETECTED] Temp: {temp}°C")
     else:
-        print(f"✅ [DATA CLEAN] RPM: {rpm} | Temp: {temp}°C")
+        print(f" [DATA CLEAN] RPM: {rpm} | Temp: {temp}°C")
 
     # ΑΠΟΘΗΚΕΥΣΗ ΓΙΑ ΤΟ DASHBOARD
     dashboard_data = {
@@ -34,7 +34,7 @@ def inspect_telemetry(data):
     }
     with open("live_status.json", "w") as f:
         json.dump(dashboard_data, f)
-        
+
 def on_message(client, userdata, message):
     try:
         payload = message.payload.decode("utf-8")

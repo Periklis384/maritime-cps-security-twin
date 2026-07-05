@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8ab83d2c391035a41b86acc0af5fa4ec
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - lcdDisplay: {instanceID: 0}
+  - signalTower: {fileID: 919132149155446097, guid: 1d15feed1efeffb4cbd800153424db1a, type: 3}
+  - conveyorAudioSource: {instanceID: 0}
+  - emergencySirenSource: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
